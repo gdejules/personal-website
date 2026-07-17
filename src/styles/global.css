@@ -170,28 +170,39 @@ footer .socials {
 }
 
 .nav-links a {
+  display: block;
+  padding: 0.7rem 0.25rem;
   text-align: center;
   text-decoration: none;
   font-family: var(--font-lato);
   font-weight: 400;
-  font-size: 1.2rem;
-  font-weight: normal;
+  font-size: 1.05rem;
   text-transform: uppercase;
   border-bottom: 1px solid transparent;
+  border-radius: 8px;
 }
 
 .nav-links a:hover,
 .nav-links a:focus {
   color: var(--secondary-color);
-  border-bottom: 1px solid var(--secondary-color);
+  background-color: var(--secondary-lower-opacity);
+  border-bottom-color: var(--secondary-color);
 }
 
 :has(.menu[aria-expanded="true"]) .nav-links {
-  display: unset;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
   position: absolute;
-  top: 40px;
-  left: 0px;
+  top: calc(100% + 0.4rem);
+  left: 0;
+  right: 0;
+  padding: 0.5rem;
   background-color: var(--muted-color);
+  border: 1px solid var(--dark-lower-opacity);
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(27, 38, 50, 0.12);
+  z-index: 10;
 }
 
 a {
